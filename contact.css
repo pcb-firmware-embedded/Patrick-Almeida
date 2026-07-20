@@ -1,0 +1,155 @@
+/* ==============================
+   CONTACT
+================================ */
+
+#contact{
+    padding:140px 20px;
+    background:#08111F;
+}
+
+.contact-container{
+    max-width:720px;
+    margin:auto;
+    text-align:center;
+}
+
+.contact-label{
+    display:block;
+    color:#00D9FF;
+    font-size:14px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.contact-container h2{
+    color:#60d6ba;
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.contact-introduction{
+    color:#8C99AD;
+    font-size:18px;
+    line-height:1.8;
+    max-width:620px;
+    margin:0 auto 70px;
+}
+
+/* ==============================
+   FORM
+================================ */
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:18px 22px;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    background:#101C2F;
+
+    color:white;
+
+    font-size:16px;
+
+    border-radius:8px;
+
+    transition:.35s;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+
+    color:#7D8796;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    outline:none;
+
+    border-color:#00D9FF;
+
+    box-shadow:0 0 0 3px rgba(0,217,255,.12);
+
+}
+
+.contact-form textarea{
+
+    resize:vertical;
+
+    min-height:180px;
+
+}
+
+/* ==============================
+   BUTTON
+================================ */
+
+.contact-form button{
+
+    width:220px;
+
+    margin:35px auto 0;
+
+    padding:18px;
+
+    border:2px solid #00D9FF;
+
+    background:transparent;
+
+    color:#00D9FF;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    border-radius:8px;
+
+    transition:.35s;
+}
+
+.contact-form button:hover{
+
+    background:#00D9FF;
+
+    color:#08111F;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 35px rgba(0,217,255,.25);
+
+}
+
+/* ==============================
+   MOBILE
+================================ */
+
+@media(max-width:768px){
+
+    #contact{
+        padding:90px 20px;
+    }
+
+    .contact-container h2{
+        font-size:42px;
+    }
+
+    .contact-introduction{
+        font-size:16px;
+    }
+
+}

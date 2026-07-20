@@ -1,0 +1,17 @@
+18V regulator-AC-DC convertor
+
+
+This project involves the design of an 18V regulated AC-to-DC power converter for stable DC output.
+
+The system converts high-voltage AC input into a controlled 18V DC output using rectification, filtering, and voltage regulation stages.
+
+It includes components such as a transformer, bridge rectifier, smoothing capacitors, and a voltage regulator to ensure consistent output.
+
+The design focuses on minimizing ripple, improving efficiency, and maintaining safe electrical isolation.
+
+This type of power supply is commonly used in embedded systems, industrial electronics, and hardware prototyping applications.
+
+Skills
+
+DFM (Design for Manufacturing)
+PCB Design and Layout

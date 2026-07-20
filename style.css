@@ -1,0 +1,235 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  /* padding: 0; */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #08111f;
+  color: #e8eef8;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: rgba(8, 17, 31, 0.95);
+  border-bottom: 1px solid #26354b;
+  z-index: 100;
+}
+
+nav {
+  max-width: 1150px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav div {
+  display: flex;
+  gap: 24px;
+}
+
+a {
+  color: #60d6ba;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 90px 20px;
+}
+
+.hero {
+  /* min-height: 80vh;
+  display: flex;
+  align-items: center; */
+
+    width:100%;
+    height:100%;
+
+    position:relative;
+
+    background-image:url("image/background1.png");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+
+.hero-badge{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 24px;
+
+    border: 1px solid #60d6ba;
+    border-radius: 50px;
+
+    background: rgba(0, 217, 255, 0.06);
+    backdrop-filter: blur(8px);
+
+    color: #60d6ba;
+    
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 35px;
+
+    transition: .35s;
+}
+
+.hero-badge i{
+    font-size: 18px;
+}
+
+.hero-badge:hover{
+
+    background: rgba(0,217,255,.15);
+
+    box-shadow:
+        0 0 15px rgba(0,217,255,.25);
+
+    transform: translateY(-2px);
+}
+
+.hero h1 {
+  max-width: 800px;
+  margin: 12px 0 20px;
+  font-size: clamp(44px, 7vw, 80px);
+  line-height: 1.05;
+  color: #60d6ba;
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+.hero-name {
+    font-size: 19px;
+      color: #60d6ba;
+}
+
+.hi-there {
+  /* font-size: 18px; */
+  font-weight: 600;
+}
+
+.hero p {
+  max-width: 700px;
+  margin-bottom: 24px;
+  color: #b9c4d4;
+  font-size: 18px;
+}
+
+.hero a {
+  display: inline-block;
+  margin: 8px 12px 8px 0;
+  padding: 12px 22px;
+  border: 1px solid #60d6ba;
+  border-radius: 6px;
+}
+
+h2 {
+  /* margin-bottom: 30px; */
+  font-size: 36px;
+  color: #60d6ba;;
+}
+
+footer {
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 1px solid #26354b;
+  color: #60d6ba;
+}
+
+@media (max-width: 700px) {
+  nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav div {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .project {
+    grid-template-columns: 1fr;
+  }
+}
+
+.logo-name{
+    font-family: "Poppins", sans-serif;
+    font-size: 2.3rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: default;
+        /* background: linear-gradient(90deg, #ef4444, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text; */
+}
+
+.logo-name span{
+    display: inline-block;
+    transition: all .35s ease;
+}
+
+/* Patrick */
+.patrick{
+    /* color:#e63946;
+    text-shadow:
+        0 0 5px rgba(230,57,70,.2),
+        0 0 20px rgba(230,57,70,.15); */
+
+    background: linear-gradient(90deg, hsl(0, 84%, 60%), #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Almeida */
+.almeida{
+    color:#2563eb;
+    text-shadow:
+        0 0 5px rgba(37,99,235,.2),
+        0 0 20px rgba(37,99,235,.15);
+}
+
+/* Hover effect */
+.logo-name:hover .patrick{
+    color:#ff4d5a;
+    transform: translateY(-2px);
+    text-shadow:
+        0 0 10px rgba(255,77,90,.6),
+        0 0 30px rgba(255,77,90,.4),
+        0 0 50px rgba(255,77,90,.2);
+}
+
+.logo-name:hover .almeida{
+    color:#4f8dff;
+    transform: translateY(-2px);
+    text-shadow:
+        0 0 10px rgba(79,141,255,.6),
+        0 0 30px rgba(79,141,255,.4),
+        0 0 50px rgba(79,141,255,.2);
+}
+

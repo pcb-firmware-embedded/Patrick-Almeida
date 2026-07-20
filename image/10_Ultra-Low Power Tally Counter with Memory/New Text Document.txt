@@ -1,0 +1,14 @@
+Ultra-Low Power Tally Counter with Memory
+
+
+
+
+This project is a simple, ultra-low power tally counter designed for counting people, managing inventory, or even practicing soldering skills. It was developed to evaluate PCB manufacturing quality while experimenting with Microchip’s XLP (Extreme Low-Power) technology using the PIC18LF14K50 microcontroller.
+
+The design focuses on energy efficiency, so there is no dedicated power button. Instead, the device relies on deep sleep functionality to minimize power consumption. It features two buttons for incrementing and decrementing the count.
+
+A built-in buzzer provides audio feedback, allowing users to count without constantly checking the display, making the process more convenient and efficient. Even after extended periods—weeks or months—the count is preserved thanks to the microcontroller’s low-power capabilities.
+
+Instructions: Press “+” or “–” to increase or decrease the count. A long press on “+” enables or disables buzzer feedback. A long press on “–” resets the counter. After 60 seconds of inactivity, the device enters deep sleep mode and the display turns off. Pressing any button wakes the device from sleep.
+
+Components: 1× PCB, 1× PIC18LF14K50 microcontroller, 1× 3461AS 4-digit 7-segment display, 2× tactile push buttons, and 1× CR2032 battery holder.

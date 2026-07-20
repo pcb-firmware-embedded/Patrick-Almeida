@@ -1,0 +1,7 @@
+DC-DC converter for charging a cellphone
+
+
+
+
+
+This device is designed to be a compact solution that converts a wide range of input power sources into a stable and safe 5V USB output for charging mobile phones anywhere. It can work with various solar panels and is simple enough for anyone to use—no batteries, inverters, or additional chargers required.

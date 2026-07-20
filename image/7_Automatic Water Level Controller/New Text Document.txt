@@ -1,0 +1,9 @@
+Automatic Water Level Controller
+
+
+This circuit automatically controls water tank filling without any programming. When the tank is empty, the motor turns ON, and it automatically shuts OFF at full level. Once the water drops below a set point, it starts again.
+
+Built using simple components like BJT transistors and an SCR, it provides reliable automation at low cost. Floating sensors detect water levels, while the SCR handles latching control for continuous operation.
+
+A simple, efficient solution for fully automatic tank management.
+

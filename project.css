@@ -1,0 +1,448 @@
+/* =========================================
+   FEATURED PROJECTS
+========================================= */
+
+#projects {
+  padding: 120px 24px;
+  background: #08111F;
+  color: #fff;
+  overflow: hidden;
+}
+
+.projects-container {
+  width: min(100%, 1180px);
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.projects-header {
+  margin-bottom: 90px;
+}
+
+.projects-label {
+  margin: 0 0 14px;
+  color: #666;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+#projects h2 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 400;
+}
+
+
+/* =========================================
+   GALLERY
+========================================= */
+
+.projects-gallery {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 38px;
+  row-gap: 110px;
+  align-items: start;
+}
+
+.project {
+  min-width: 0;
+  opacity: 0;
+  transform: translateY(90px);
+  transition:
+    opacity 900ms ease,
+    transform 900ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.project-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #101c2f;
+}
+
+.project-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #000;
+  transform: scaleY(1);
+  transform-origin: bottom;
+  transition:
+    transform 1.1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project.is-visible .project-image::after {
+  transform: scaleY(0);
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transform: scale(1.12);
+  transition:
+    transform 900ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 500ms ease;
+}
+
+.project.is-visible .project-image img {
+  transform: scale(1);
+}
+
+.project-link:hover .project-image img {
+  transform: scale(1.06);
+  filter: grayscale(0%);
+}
+
+
+/* =========================================
+   PROJECT INFO
+========================================= */
+
+.project-info {
+  margin-top: 20px;
+}
+
+.project-number {
+  margin: 0 0 12px;
+  color: #555;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 500ms ease 250ms,
+    transform 500ms ease 250ms;
+}
+
+.project.is-visible .project-number {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-info h3 {
+  max-width: 360px;
+  margin: 0;
+  font-size: clamp(27px, 2.5vw, 40px);
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: -0.055em;
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 650ms ease 320ms,
+    transform 650ms cubic-bezier(0.16, 1, 0.3, 1) 320ms;
+}
+
+.project.is-visible .project-info h3 {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-description {
+  max-width: 430px;
+  margin: 16px 0 0;
+  color: #777;
+  font-size: 17px;
+  line-height: 1.48;
+  opacity: 0;
+  transform: translateY(25px);
+  transition:
+    opacity 650ms ease 420ms,
+    transform 650ms ease 420ms;
+}
+
+.project.is-visible .project-description {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-tools {
+  margin: 17px 0 0;
+  color: #555;
+  font-size: 12px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 600ms ease 500ms,
+    transform 600ms ease 500ms;
+}
+
+.project.is-visible .project-tools {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   HOVER ANIMATION
+========================================= */
+
+.project-info h3 {
+  transition:
+    opacity 650ms ease 320ms,
+    transform 650ms cubic-bezier(0.16, 1, 0.3, 1) 320ms,
+    color 300ms ease;
+}
+
+.project-link:hover .project-info h3 {
+  transform: translateX(10px);
+  color: #aaa;
+}
+
+.project-link:hover .project-number {
+  color: #fff;
+}
+
+
+/* =========================================
+   PROJECT POSITIONS
+========================================= */
+
+.project-one {
+  grid-column: 1 / span 5;
+}
+
+.project-one .project-image {
+  aspect-ratio: 4 / 5;
+}
+
+.project-two {
+  grid-column: 7 / span 5;
+  margin-top: 150px;
+}
+
+.project-two .project-image {
+  aspect-ratio: 4 / 5.4;
+}
+
+.project-three {
+  grid-column: 1 / span 5;
+    /* margin-top: 185px; */
+}
+
+.project-three .project-image {
+  aspect-ratio: 4 / 5.4;
+}
+
+
+.project-four {
+  grid-column: 7 / span 5;
+  margin-top: 185px;
+}
+
+.project-four .project-image {
+  aspect-ratio: 4 / 4.7;
+}
+
+
+.project-five {
+  grid-column: 1 / span 5;
+}
+
+.project-five .project-image {
+  aspect-ratio: 4 / 5;
+}
+
+/* =========================================
+   QUOTE BLOCK
+========================================= */
+/* 
+.project-quote {
+  position: relative;
+  display: flex;
+  min-height: 500px;
+  padding: 46px;
+  box-sizing: border-box;
+  align-items: flex-start;
+  overflow: hidden;
+  background: #ef0000;
+}
+
+.project-quote::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #000;
+  transform: translateY(0);
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-three.is-visible .project-quote::after {
+  transform: translateY(-100%);
+}
+
+.project-quote p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(38px, 4.4vw, 64px);
+  font-weight: 700;
+  line-height: 0.91;
+  letter-spacing: -0.068em;
+  opacity: 0;
+  transform: translateY(50px);
+  transition:
+    opacity 700ms ease 400ms,
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1) 400ms;
+}
+
+.project-three.is-visible .project-quote p {
+  opacity: 1;
+  transform: translateY(0);
+} */
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  #projects {
+    padding: 90px 20px;
+  }
+
+  .projects-header {
+    margin-bottom: 70px;
+  }
+
+  .projects-gallery {
+    column-gap: 24px;
+    row-gap: 80px;
+  }
+
+  .project-one,
+  .project-three,
+  .project-five {
+    grid-column: 1 / span 6;
+  }
+
+  .project-two,
+  .project-four {
+    grid-column: 7 / span 6;
+  }
+
+  .project-two {
+    margin-top: 90px;
+  }
+
+  .project-four {
+    margin-top: 120px;
+  }
+
+  .project-five {
+    min-height: 420px;
+    padding: 32px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  #projects {
+    padding: 72px 16px;
+  }
+
+  .projects-header {
+    margin-bottom: 55px;
+  }
+
+  #projects h2 {
+      font-size: 36px;
+  }
+
+  .projects-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 75px;
+  }
+
+  .project-one,
+  .project-two,
+  .project-three,
+  .project-four,
+  .project-five {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .project-one,
+  .project-three,
+   .project-five  {
+    padding-right: 28px;
+    box-sizing: border-box;
+  }
+
+  .project-two,
+  .project-four {
+    padding-left: 28px;
+    box-sizing: border-box;
+  }
+
+  .project-quote {
+    min-height: auto;
+    padding: 30px;
+  }
+
+  .project-info h3 {
+    max-width: none;
+    font-size: 30px;
+  }
+
+  .project-description {
+    max-width: none;
+    font-size: 16px;
+  }
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .project,
+  .project-image::after,
+  .project-image img,
+  .project-number,
+  .project-info h3,
+  .project-description,
+  .project-tools,
+  .project-quote::after,
+  .project-quote p {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
